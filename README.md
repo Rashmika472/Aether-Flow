@@ -116,7 +116,7 @@ git clone [https://github.com/your-username/aether-flow.git](https://github.com/
 ```bash
 cd project-2/server
 npm install
-npm start
+npm start or npx tsx index.ts
 cd project-2/frontend
 npm install
 npm run dev
